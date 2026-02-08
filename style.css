@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background:
+    radial-gradient(circle at top, #ffeef4, transparent 60%),
+    linear-gradient(180deg, #fff6fa, #ffffff);
+  margin: 0;
+  color: #444;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 70px 20px 60px;
+  background: linear-gradient(180deg, #fde2e4, #ffeef4);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+header p {
+  margin-top: 12px;
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+/* LOADING */
+#loading {
+  text-align: center;
+  padding: 35px;
+  font-size: 0.95rem;
+  color: #aaa;
+  font-style: italic;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  padding: 40px 22px 60px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 22px;
+  padding: 22px 22px 24px;
+  box-shadow:
+    0 12px 30px rgba(255, 150, 180, 0.18),
+    inset 0 0 0 1px rgba(255, 220, 230, 0.6);
+  animation: fadeUp 0.9s ease forwards;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  color: #ff7aa2;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  color: #bbb;
+  font-size: 0.95rem;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 28px 20px;
+  background: linear-gradient(180deg, #ffeef4, #fde2e4);
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.9rem;
+  }
+
+  .cards {
+    padding: 35px 18px 55px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
